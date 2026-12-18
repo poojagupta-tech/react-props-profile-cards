@@ -13,7 +13,7 @@ function App() {
     <>
     <div className='w-full h-screen bg-zinc-300 flex gap-4 items-center justify-center'>
       {data.map((item, index)=>(
-        <Card image={item.image} profession = {item.profession} name = {item.name}/>
+        <Card values ={item}/>
       ))}
       
     </div>
